@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OnFlex Movement | Mobile Stretching &amp; Mobility in Johnstown, PA</title>
+<meta name="description" content="1:1 assisted stretching and mobility coaching from a clinical exercise physiologist. We come to your home, office or gym in Johnstown and Westmont.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OnFlex Movement | Move better for the long run">
+<meta property="og:description" content="1:1 assisted stretching and mobility coaching from a clinical exercise physiologist, at your home, office or gym in Johnstown and Westmont.">
+<meta property="og:url" content="https://onflex.fit/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316302B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='600' fill='%23F7F4EE' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#F7F4EE; --paper:#FFFFFF; --line:#E4DDD1;
+  --ink:#16302B; --text:#1E2A2B; --body:#3F4A4A; --muted:#5A6262;
+  --green:#2F5D50; --green-dark:#1F4238; --sand:#B08A5A; --sand-light:#D9BF94;
+  --on-dark:#F7F4EE; --on-dark-body:#D6DDDA; --on-dark-muted:#C9D3CF;
+  --serif:Fraunces, Georgia, serif; --sans:Inter, system-ui, -apple-system, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+a:hover{color:var(--green-dark)}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+section{scroll-margin-top:80px}
+h1,h2{font-family:var(--serif);font-weight:500;color:var(--ink);margin:0;letter-spacing:-0.01em}
+h2{font-size:clamp(32px,4vw,44px);line-height:1.1}
+h3{margin:0;color:var(--ink)}
+p{margin:0}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:600}
+.lead{font-size:18px;line-height:1.6;color:var(--muted);margin-top:16px;max-width:600px}
+.pad{padding-top:96px;padding-bottom:96px}
+.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dark{background:var(--ink);color:var(--on-dark)}
+
+/* buttons */
+.btn{display:inline-block;text-decoration:none;font-weight:500;font-size:16px;padding:16px 28px;border-radius:999px;border:1px solid transparent;text-align:center;transition:background .15s,color .15s}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{background:var(--green-dark);color:#fff}
+.btn-outline{border-color:var(--ink);color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:var(--on-dark)}
+.btn-light{background:var(--on-dark);color:var(--ink)}
+.btn-light:hover{background:#fff;color:var(--ink)}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(247,244,238,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.wordmark{text-decoration:none;font-family:var(--serif);color:var(--ink);font-size:26px;display:flex;align-items:baseline;gap:7px;white-space:nowrap}
+.wordmark b{font-weight:600}
+.wordmark i{font-weight:400;color:var(--green)}
+.nav-links{display:flex;align-items:center;gap:28px;font-size:15px}
+.nav-links a:not(.btn){color:var(--text);text-decoration:none}
+.nav-links a:not(.btn):hover{color:var(--green)}
+.nav-links .btn{padding:12px 20px;font-size:15px;white-space:nowrap}
+.short{display:none}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:64px;padding-top:88px;padding-bottom:80px}
+.hero-copy{flex:1 1 460px;min-width:0}
+.hero h1{font-size:clamp(44px,5.4vw,72px);line-height:1.04;letter-spacing:-0.02em;margin-top:20px}
+.hero .sub{font-size:20px;line-height:1.55;color:var(--body);margin-top:28px;max-width:520px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.proof{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;font-size:14px;color:var(--muted)}
+.proof span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sand);margin-right:10px;vertical-align:middle}
+.hero-photo{flex:1 1 420px;min-width:0}
+.photo{width:100%;border-radius:20px;background:linear-gradient(160deg,#E3DCCF,#D4CBBB);display:flex;align-items:flex-end;padding:24px;color:#6B6458;font-size:14px}
+.hero-photo .photo{aspect-ratio:4/5}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:48px;margin-top:56px}
+.num{font-family:var(--serif);font-size:48px;color:var(--sand);line-height:1}
+.steps h3{font-size:21px;font-weight:600;margin:20px 0 10px}
+.steps p{font-size:16px;line-height:1.6;color:var(--body)}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;margin-top:48px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:36px}
+.card h3{font-size:20px;font-weight:600;margin-bottom:12px}
+.card p{font-size:16px;line-height:1.6;color:var(--body)}
+
+/* founder */
+.founder{display:flex;flex-wrap:wrap;align-items:center;gap:64px}
+.founder-photo{flex:0 1 380px;min-width:0}
+.founder-photo .photo{aspect-ratio:1/1;background:linear-gradient(160deg,#2A4640,#23403A);color:var(--on-dark-muted)}
+.founder-copy{flex:1 1 460px;min-width:0}
+.dark .eyebrow{color:var(--sand-light)}
+.dark h2{color:var(--on-dark);font-size:clamp(30px,3.4vw,40px);line-height:1.15;margin-top:18px}
+.dark .bio{font-size:18px;line-height:1.6;color:var(--on-dark-body);margin-top:24px}
+.points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin-top:36px}
+.points b{display:block;font-weight:600;font-size:16px;color:var(--on-dark);margin-bottom:6px}
+.points span{font-size:15px;line-height:1.55;color:var(--on-dark-muted)}
+
+/* pricing */
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;margin-top:48px;align-items:stretch}
+.price{border:1px solid var(--line);border-radius:16px;padding:36px;display:flex;flex-direction:column;gap:14px;background:var(--paper)}
+.price h3{font-size:18px;font-weight:600}
+.amount{font-family:var(--serif);font-size:44px;color:var(--ink)}
+.amount small{font-family:var(--sans);font-size:16px;color:var(--muted)}
+.price p{font-size:15px;line-height:1.6;color:var(--body);flex-grow:1}
+.price .btn{padding:14px}
+.price.featured{background:var(--ink);border-color:var(--ink)}
+.price.featured h3,.price.featured .amount{color:var(--on-dark)}
+.price.featured .amount small{color:var(--on-dark-muted)}
+.price.featured p{color:var(--on-dark-body)}
+.tag{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--sand-light);margin-left:8px}
+.fineprint{margin-top:28px;font-size:14px;line-height:1.7;color:var(--muted)}
+
+/* faq */
+.faq{margin-top:40px;max-width:820px}
+.faq details{border-bottom:1px solid var(--line);padding:22px 0}
+.faq summary{cursor:pointer;font-size:18px;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:400;color:var(--green);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin-top:12px;font-size:16px;line-height:1.65;color:var(--body);max-width:680px}
+
+/* closing */
+.closing{text-align:center;padding-top:104px;padding-bottom:104px}
+.closing h2{font-size:clamp(36px,4.4vw,56px);max-width:760px;margin:0 auto}
+.closing p{font-size:19px;line-height:1.55;color:var(--body);max-width:600px;margin:20px auto 0}
+.closing .actions{justify-content:center;margin-top:36px}
+.closing .note{font-size:15px;color:var(--muted);margin-top:28px}
+
+/* footer */
+footer{background:var(--ink);color:var(--on-dark-muted)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding-top:48px;padding-bottom:48px;font-size:15px}
+.foot .wordmark{font-size:22px;color:var(--on-dark)}
+.foot .wordmark i{color:var(--sand-light)}
+.foot-col{display:flex;flex-direction:column;gap:6px}
+.foot a{color:var(--on-dark)}
+.copyright{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;padding-bottom:28px;font-size:13px}
+
+@media (max-width:820px){
+  .nav-links a:not(.btn){display:none}
+  .wrap{padding-left:22px;padding-right:22px}
+  .pad{padding-top:72px;padding-bottom:72px}
+  .photo.placeholder{display:none}
+  .hero-photo:has(.placeholder),.founder-photo:has(.placeholder){display:none}
+  .points{grid-template-columns:1fr}
+  .short{display:inline}.long{display:none}
+  .hero{padding-top:56px;gap:40px}
+  .founder{gap:40px}
+}
+@media (max-width:420px){
+  .wordmark{font-size:21px}
+  .nav-links .btn{padding:10px 14px;font-size:14px}
+  .actions .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="wordmark" href="#top" aria-label="OnFlex Movement home"><b>OnFlex</b><i>Movement</i></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary" href="https://calendly.com/ryan-onflex/30min" target="_blank" rel="noopener"><span class="long">Book a Free Movement Check</span><span class="short">Book free check</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Mobile stretching &amp; mobility · Johnstown, PA</p>
+      <h1>Move better for the long run.</h1>
+      <p class="sub">1:1 assisted stretching and mobility coaching from a clinical exercise physiologist, at your home, office or gym in Johnstown and Westmont.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://calendly.com/ryan-onflex/30min" target="_blank" rel="noopener">Book a Free Movement Check</a>
+        <a class="btn btn-outline" href="#pricing">See pricing</a>
+      </div>
+      <div class="proof">
+        <span>MS, Clinical Exercise Physiology · Pitt</span>
+        <span>2,000+ hours of 1:1 sessions</span>
+        <span>Official recovery partner of MorGainz</span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- PHOTO: replace this div with <img src="hero.jpg" alt="Ryan stretching a client" class="photo" style="object-fit:cover"> -->
+      <div class="photo placeholder" role="img" aria-label="Photo coming soon"></div>
+    </div>
+  </section>
+
+  <section id="how" class="band">
+    <div class="wrap pad">
+      <h2>How it works</h2>
+      <p class="lead">Three steps, starting with a free visit.</p>
+      <div class="steps">
+        <div>
+          <div class="num">01</div>
+          <h3>Free Movement Check</h3>
+          <p>In 30 minutes we screen how you move, work on what we find, then re-test so you can feel the difference.</p>
+        </div>
+        <div>
+          <div class="num">02</div>
+          <h3>A plan for your body</h3>
+          <p>You leave knowing the two or three areas that matter most and what we'll do about them.</p>
+        </div>
+        <div>
+          <div class="num">03</div>
+          <h3>We come to you</h3>
+          <p>Sessions at your home, office or gym, on your schedule. We bring everything.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap pad">
+    <h2>Who we help</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Professionals who sit all day</h3>
+        <p>Long hours at a desk or in meetings show up in your back, hips and neck. We fit sessions around your workday, at your office or home.</p>
+      </div>
+      <div class="card">
+        <h3>Active adults 40+</h3>
+        <p>You still run, lift, golf or play, and you want to keep doing it for decades. We protect the range of motion that makes that possible.</p>
+      </div>
+      <div class="card">
+        <h3>Gym members in training</h3>
+        <p>Lifting, HYROX and running load the same joints week after week. Mobility work keeps your training moving forward.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="dark">
+    <div class="wrap pad founder">
+      <div class="founder-photo">
+        <!-- PHOTO: replace with <img src="ryan.jpg" alt="Ryan Cotchen" class="photo" style="object-fit:cover"> -->
+        <div class="photo placeholder" role="img" aria-label="Photo coming soon"></div>
+      </div>
+      <div class="founder-copy">
+        <p class="eyebrow">Why OnFlex Movement</p>
+        <h2>The bridge between healthcare and fitness, at your door.</h2>
+        <p class="bio">I'm Ryan Cotchen, a clinical exercise physiologist from Johnstown. I earned my master's in Clinical Exercise Physiology at the University of Pittsburgh, work in cardiac rehabilitation, and have spent more than 2,000 hours doing one-on-one stretch work. Most people don't need another gym membership. They need someone who understands how the body works to look at how they move, fix what's holding them back, and keep them on track.</p>
+        <div class="points">
+          <div><b>You see the change</b><span>We test before and after every session.</span></div>
+          <div><b>No commute</b><span>Recovery that fits a schedule that's already full.</span></div>
+          <div><b>Evidence, not hype</b><span>Grounded in exercise science, explained in plain terms.</span></div>
+          <div><b>An investment that compounds</b><span>Mobility is easier to keep than to get back.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS: add back once you have real quotes with client permission.
+  <section class="wrap pad">
+    <h2>What clients say</h2>
+    <div class="cards">
+      <figure class="card" style="margin:0"><blockquote style="margin:0;font-family:var(--serif);font-size:22px;line-height:1.45;color:var(--ink)">"Quote"</blockquote><figcaption style="margin-top:20px;color:var(--muted)">First name L. · What they do</figcaption></figure>
+    </div>
+  </section>
+  -->
+
+  <section id="pricing" class="band">
+    <div class="wrap pad">
+      <h2>Simple pricing. Start free.</h2>
+      <p class="lead">Every client starts with a free movement check. From there, pick the option that fits how often you want to work together.</p>
+      <div class="prices">
+        <div class="price">
+          <h3>Free Movement Check</h3>
+          <div class="amount">Free</div>
+          <p>30 minutes at your location. A movement screen, targeted work on what we find, a re-test, and your top focus areas.</p>
+          <a class="btn btn-outline" href="https://calendly.com/ryan-onflex/30min" target="_blank" rel="noopener">Book free check</a>
+        </div>
+        <div class="price">
+          <h3>Starter Pack</h3>
+          <div class="amount">$200</div>
+          <p>Three 60-minute sessions at your location, with before-and-after testing each time.</p>
+          <a class="btn btn-outline" href="https://calendly.com/ryan-onflex/30min" target="_blank" rel="noopener">Get started</a>
+        </div>
+        <div class="price featured">
+          <h3>Membership <span class="tag">Most popular</span></h3>
+          <div class="amount">$225<small> / month</small></div>
+          <p>Three 60-minute sessions a month plus a 20-minute weekly check-in by phone or Zoom. Your rate stays locked for as long as you're a member.</p>
+          <a class="btn btn-light" href="https://calendly.com/ryan-onflex/30min" target="_blank" rel="noopener">Become a member</a>
+        </div>
+      </div>
+      <p class="fineprint">MorGainz members get the membership at $200/month. Event recovery stations: $600 half day (4 hrs), $1,000 full day (8 hrs) — <a href="mailto:ryan@onflex.fit?subject=Event%20recovery%20station">ask about your event</a>.<br>Travel within 25 miles of Johnstown is included. Please give 24 hours' notice to cancel or reschedule. OnFlex Movement does not bill insurance.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap pad">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Is this physical therapy?</summary>
+        <p>No. OnFlex Movement offers assisted stretching and mobility coaching, not physical therapy or medical treatment. If something you describe needs a medical look, we'll tell you and point you to the right provider.</p>
+      </details>
+      <details>
+        <summary>What should I wear?</summary>
+        <p>Comfortable clothes you can move in, like athletic wear. No jeans or anything restrictive.</p>
+      </details>
+      <details>
+        <summary>Do you bring all the equipment?</summary>
+        <p>Yes. We bring a professional table and everything else the session needs. All you need is a little floor space.</p>
+      </details>
+      <details>
+        <summary>How far do you travel?</summary>
+        <p>Johnstown, Westmont, Richland and surrounding areas, within about 25 miles of Johnstown at no extra charge. Farther than that, ask and we'll let you know.</p>
+      </details>
+      <details>
+        <summary>How often should I book sessions?</summary>
+        <p>Most clients do best with three sessions a month. After your free movement check, we'll recommend what fits your body and goals.</p>
+      </details>
+      <details>
+        <summary>Can I cancel or reschedule?</summary>
+        <p>Yes, with at least 24 hours' notice.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap closing">
+      <h2>Start with a free movement check.</h2>
+      <p>30 minutes. You'll leave knowing what's tight, why it matters and what to do about it, whether or not you book again.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://calendly.com/ryan-onflex/30min" target="_blank" rel="noopener">Book a Free Movement Check</a>
+      </div>
+      <p class="note">Or try it at Recovery Happy Hour, Mondays 5–7 pm at MorGainz Richland.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-col">
+      <span class="wordmark"><b>OnFlex</b><i>Movement</i></span>
+      <span>Move well for the long run.</span>
+    </div>
+    <div class="foot-col">
+      <span>Johnstown, Westmont, Richland &amp; surrounding areas</span>
+      <a href="mailto:ryan@onflex.fit">ryan@onflex.fit</a>
+      <a href="https://www.instagram.com/onflex.fit/" target="_blank" rel="noopener">@onflex.fit on Instagram</a>
+    </div>
+  </div>
+  <div class="wrap copyright">© 2026 OnFlex Movement</div>
+</footer>
+
+</body>
+</html>
